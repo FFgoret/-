@@ -1,0 +1,174 @@
+2025-11-16 16:07:55,434 - __main__ - INFO - Starting Model Management Bot...
+2025-11-16 16:07:55,435 - __main__ - INFO - All routers registered successfully
+2025-11-16 16:07:55,435 - __main__ - INFO - Bot is ready and starting to poll...
+2025-11-16 16:07:55,435 - __main__ - INFO - Bot is starting up...
+2025-11-16 16:07:55,451 - database.db - INFO - Database initialized successfully
+2025-11-16 16:07:55,452 - __main__ - INFO - Database initialized successfully
+2025-11-16 16:07:55,464 - database.db - INFO - Added user 7295018817 with role super_admin
+2025-11-16 16:07:55,466 - __main__ - INFO - Super admin user 7295018817 ensured in database
+2025-11-16 16:07:55,466 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-11-16 16:07:55,468 - apscheduler.scheduler - INFO - Added job "send_weekly_partner_reminder" to job store "default"
+2025-11-16 16:07:55,468 - apscheduler.scheduler - INFO - Scheduler started
+2025-11-16 16:07:55,469 - bot.scheduler - INFO - [Scheduler] AsyncIOScheduler started; weekly partner reminder scheduled (Sun 14:00 MSK)
+2025-11-16 16:07:55,469 - __main__ - INFO - Bot startup completed successfully
+2025-11-16 16:07:55,469 - aiogram.dispatcher - INFO - Start polling
+2025-11-16 16:07:55,568 - aiogram.dispatcher - INFO - Run polling for bot @ggasdfq3w_bot id=8222443171 - 'goretr'
+2025-11-16 16:07:55,803 - aiogram.event - INFO - Update id=874723723 is handled. Duration 203 ms by bot id=8222443171
+2025-11-16 16:08:23,965 - aiogram.event - INFO - Update id=874723724 is handled. Duration 156 ms by bot id=8222443171
+2025-11-16 16:08:52,442 - aiogram.event - INFO - Update id=874723725 is handled. Duration 156 ms by bot id=8222443171
+2025-11-16 16:08:55,136 - aiogram.event - INFO - Update id=874723726 is handled. Duration 311 ms by bot id=8222443171
+2025-11-16 16:08:56,171 - aiogram.event - INFO - Update id=874723727 is handled. Duration 484 ms by bot id=8222443171
+2025-11-16 16:08:57,046 - aiogram.event - INFO - Update id=874723728 is handled. Duration 328 ms by bot id=8222443171
+2025-11-16 16:08:59,303 - aiogram.event - INFO - Update id=874723729 is handled. Duration 172 ms by bot id=8222443171
+2025-11-16 16:09:04,442 - aiogram.event - INFO - Update id=874723730 is handled. Duration 281 ms by bot id=8222443171
+2025-11-16 16:09:06,468 - aiogram.event - INFO - Update id=874723731 is handled. Duration 171 ms by bot id=8222443171
+2025-11-16 16:09:09,287 - aiogram.event - INFO - Update id=874723732 is handled. Duration 171 ms by bot id=8222443171
+2025-11-16 16:09:12,620 - aiogram.event - INFO - Update id=874723733 is handled. Duration 156 ms by bot id=8222443171
+2025-11-16 16:09:14,100 - database.db - INFO - Added model катюха with ID 2 for sub-partner ОНЛАЙН 1
+2025-11-16 16:09:14,108 - database.db - INFO - Created application 2 for model 2 with pending_admin status
+2025-11-16 16:09:14,434 - handlers.agent - INFO - Model 2 submitted by agent 8190331400
+2025-11-16 16:09:14,575 - aiogram.event - INFO - Update id=874723734 is handled. Duration 484 ms by bot id=8222443171
+2025-11-16 16:09:22,937 - handlers.super_admin - INFO - Processing rejection for application 2
+2025-11-16 16:09:22,964 - database.db - INFO - Updated application 2 status to rejected
+2025-11-16 16:09:22,967 - handlers.super_admin - INFO - Application database update result for app 2: True
+2025-11-16 16:09:23,057 - handlers.super_admin - INFO - Model status database update result for model 2: True
+2025-11-16 16:09:23,387 - handlers.super_admin - INFO - Agent 8190331400 notified about rejection of model катюха
+2025-11-16 16:09:23,389 - handlers.super_admin - INFO - Application 2 and model 2 rejected by admin
+2025-11-16 16:09:23,535 - aiogram.event - INFO - Update id=874723735 is handled. Duration 609 ms by bot id=8222443171
+2025-11-16 16:09:40,989 - aiogram.event - INFO - Update id=874723736 is handled. Duration 156 ms by bot id=8222443171
+2025-11-16 16:09:42,203 - aiogram.event - INFO - Update id=874723737 is handled. Duration 313 ms by bot id=8222443171
+2025-11-16 16:09:43,203 - aiogram.event - INFO - Update id=874723738 is handled. Duration 500 ms by bot id=8222443171
+2025-11-16 16:09:44,067 - aiogram.event - INFO - Update id=874723739 is handled. Duration 406 ms by bot id=8222443171
+2025-11-16 16:09:51,370 - aiogram.event - INFO - Update id=874723740 is handled. Duration 156 ms by bot id=8222443171
+2025-11-16 16:09:54,796 - aiogram.event - INFO - Update id=874723741 is handled. Duration 172 ms by bot id=8222443171
+2025-11-16 16:09:57,877 - aiogram.event - INFO - Update id=874723742 is handled. Duration 156 ms by bot id=8222443171
+2025-11-16 16:10:03,377 - aiogram.event - INFO - Update id=874723743 is handled. Duration 156 ms by bot id=8222443171
+2025-11-16 16:10:06,870 - aiogram.event - INFO - Update id=874723744 is handled. Duration 156 ms by bot id=8222443171
+2025-11-16 16:10:07,796 - database.db - INFO - Added model Люба with ID 3 for sub-partner ОНЛАЙН 1
+2025-11-16 16:10:07,807 - database.db - INFO - Created application 3 for model 3 with pending_admin status
+2025-11-16 16:10:08,126 - handlers.agent - INFO - Model 3 submitted by agent 8190331400
+2025-11-16 16:10:08,267 - aiogram.event - INFO - Update id=874723745 is handled. Duration 500 ms by bot id=8222443171
+2025-11-21 15:08:33,445 - __main__ - INFO - Starting Model Management Bot...
+2025-11-21 15:08:33,445 - __main__ - INFO - All routers registered successfully
+2025-11-21 15:08:33,445 - __main__ - INFO - Bot is ready and starting to poll...
+2025-11-21 15:08:33,445 - __main__ - INFO - Bot is starting up...
+2025-11-21 15:08:33,445 - database.db - INFO - Database initialized successfully
+2025-11-21 15:08:33,445 - __main__ - INFO - Database initialized successfully
+2025-11-21 15:08:33,468 - database.db - INFO - Added user 7295018817 with role super_admin
+2025-11-21 15:08:33,469 - __main__ - INFO - Super admin user 7295018817 ensured in database
+2025-11-21 15:08:33,469 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-11-21 15:08:33,471 - apscheduler.scheduler - INFO - Added job "send_weekly_partner_reminder" to job store "default"
+2025-11-21 15:08:33,472 - apscheduler.scheduler - INFO - Scheduler started
+2025-11-21 15:08:33,473 - bot.scheduler - INFO - [Scheduler] AsyncIOScheduler started; weekly partner reminder scheduled (Sun 14:00 MSK)
+2025-11-21 15:08:33,473 - __main__ - INFO - Bot startup completed successfully
+2025-11-21 15:08:33,473 - aiogram.dispatcher - INFO - Start polling
+2025-11-21 15:08:35,927 - aiogram.dispatcher - INFO - Run polling for bot @ggasdfq3w_bot id=8222443171 - 'goretr'
+2025-11-21 15:08:36,434 - aiogram.event - INFO - Update id=874723748 is not handled. Duration 390 ms by bot id=8222443171
+2025-11-21 15:08:36,434 - aiogram.event - ERROR - Cause exception while process update id=874723748 by bot id=8222443171
+TelegramForbiddenError: Telegram server says - Forbidden: bot was blocked by the user
+Traceback (most recent call last):
+  File "C:\Users\vadik\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\dispatcher\dispatcher.py", line 309, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+  File "C:\Users\vadik\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\dispatcher\dispatcher.py", line 158, in feed_update
+    response = await self.update.wrap_outer_middleware(
+  File "C:\Users\vadik\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 25, in __call__
+    return await handler(event, data)
+  File "C:\Users\vadik\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 56, in __call__
+    return await handler(event, data)
+  File "C:\Users\vadik\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\fsm\middleware.py", line 42, in __call__
+    return await handler(event, data)
+  File "C:\Users\vadik\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\dispatcher\event\telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+  File "C:\Users\vadik\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\dispatcher\event\handler.py", line 43, in call
+    return await wrapped()
+  File "C:\Users\vadik\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\dispatcher\dispatcher.py", line 276, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+  File "C:\Users\vadik\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\dispatcher\router.py", line 146, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+  File "C:\Users\vadik\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\dispatcher\router.py", line 141, in _wrapped
+    return await self._propagate_event(
+  File "C:\Users\vadik\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\dispatcher\router.py", line 166, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+  File "C:\Users\vadik\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\dispatcher\event\telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+  File "C:\Users\vadik\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\dispatcher\event\handler.py", line 43, in call
+    return await wrapped()
+  File "c:\Users\vadik\OneDrive\Рабочий стол\bot\main.py", line 135, in cmd_start
+    await message.answer(welcome_text, parse_mode="Markdown", reply_markup=show_panel_keyboard())
+  File "C:\Users\vadik\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\methods\base.py", line 84, in emit
+    return await bot(self)
+  File "C:\Users\vadik\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\client\bot.py", line 485, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+  File "C:\Users\vadik\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\client\session\base.py", line 254, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+  File "C:\Users\vadik\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\client\session\aiohttp.py", line 185, in make_request
+    response = self.check_response(
+  File "C:\Users\vadik\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\client\session\base.py", line 128, in check_response
+    raise TelegramForbiddenError(method=method, message=description)
+aiogram.exceptions.TelegramForbiddenError: Telegram server says - Forbidden: bot was blocked by the user
+2025-11-21 15:08:37,262 - aiogram.event - INFO - Update id=874723749 is handled. Duration 234 ms by bot id=8222443171
+2025-11-21 15:08:38,457 - aiogram.event - INFO - Update id=874723750 is handled. Duration 235 ms by bot id=8222443171
+2025-11-21 15:08:39,814 - aiogram.event - INFO - Update id=874723751 is handled. Duration 405 ms by bot id=8222443171
+2025-11-21 15:08:42,787 - aiogram.event - INFO - Update id=874723752 is handled. Duration 1672 ms by bot id=8222443171
+2025-11-21 15:08:44,635 - aiogram.event - INFO - Update id=874723753 is handled. Duration 967 ms by bot id=8222443171
+2025-11-21 15:08:47,582 - aiogram.event - INFO - Update id=874723754 is handled. Duration 406 ms by bot id=8222443171
+2025-11-21 15:08:49,193 - aiogram.event - INFO - Update id=874723755 is handled. Duration 813 ms by bot id=8222443171
+2025-11-21 15:08:52,205 - aiogram.event - INFO - Update id=874723756 is handled. Duration 375 ms by bot id=8222443171
+2025-11-21 15:08:57,968 - aiogram.event - INFO - Update id=874723757 is handled. Duration 344 ms by bot id=8222443171
+2025-11-21 15:09:00,331 - aiogram.event - INFO - Update id=874723758 is handled. Duration 250 ms by bot id=8222443171
+2025-11-21 15:09:08,907 - aiogram.event - INFO - Update id=874723759 is handled. Duration 282 ms by bot id=8222443171
+2025-11-21 15:09:15,078 - aiogram.event - INFO - Update id=874723760 is not handled. Duration 829 ms by bot id=8222443171
+2025-11-21 15:09:15,079 - aiogram.event - ERROR - Cause exception while process update id=874723760 by bot id=8222443171
+TelegramBadRequest: Telegram server says - Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 183
+Traceback (most recent call last):
+  File "C:\Users\vadik\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\dispatcher\dispatcher.py", line 309, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+  File "C:\Users\vadik\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\dispatcher\dispatcher.py", line 158, in feed_update
+    response = await self.update.wrap_outer_middleware(
+  File "C:\Users\vadik\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 25, in __call__
+    return await handler(event, data)
+  File "C:\Users\vadik\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 56, in __call__
+    return await handler(event, data)
+  File "C:\Users\vadik\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\fsm\middleware.py", line 42, in __call__
+    return await handler(event, data)
+  File "C:\Users\vadik\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\dispatcher\event\telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+  File "C:\Users\vadik\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\dispatcher\event\handler.py", line 43, in call
+    return await wrapped()
+  File "C:\Users\vadik\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\dispatcher\dispatcher.py", line 276, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+  File "C:\Users\vadik\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\dispatcher\router.py", line 146, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+  File "C:\Users\vadik\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\dispatcher\router.py", line 141, in _wrapped
+    return await self._propagate_event(
+  File "C:\Users\vadik\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\dispatcher\router.py", line 174, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+  File "C:\Users\vadik\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\dispatcher\router.py", line 146, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+  File "C:\Users\vadik\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\dispatcher\router.py", line 141, in _wrapped
+    return await self._propagate_event(
+  File "C:\Users\vadik\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\dispatcher\router.py", line 166, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+  File "C:\Users\vadik\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\dispatcher\event\telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+  File "C:\Users\vadik\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\dispatcher\event\handler.py", line 43, in call
+    return await wrapped()
+  File "c:\Users\vadik\OneDrive\Рабочий стол\bot\handlers\agent.py", line 800, in receive_additional_info
+    await message.answer(
+  File "C:\Users\vadik\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\methods\base.py", line 84, in emit
+    return await bot(self)
+  File "C:\Users\vadik\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\client\bot.py", line 485, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+  File "C:\Users\vadik\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\client\session\base.py", line 254, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+  File "C:\Users\vadik\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\client\session\aiohttp.py", line 185, in make_request
+    response = self.check_response(
+  File "C:\Users\vadik\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\client\session\base.py", line 120, in check_response
+    raise TelegramBadRequest(method=method, message=description)
+aiogram.exceptions.TelegramBadRequest: Telegram server says - Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 183
+2025-11-21 15:13:30,677 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 1236] Подключение к сети было разорвано локальной системой
+2025-11-21 15:13:30,677 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8222443171)
+2025-11-21 15:13:41,751 - aiogram.dispatcher - INFO - Connection established (tryings = 1, bot id = 8222443171)
+2025-11-21 15:18:42,639 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2025-11-21 15:18:42,639 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8222443171)
+2025-11-21 15:18:53,717 - aiogram.dispatcher - INFO - Connection established (tryings = 1, bot id = 8222443171)
